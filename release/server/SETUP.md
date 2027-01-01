@@ -20,12 +20,14 @@ Wonk Kits is a software factory: a program that takes your requests in a Slack c
 
 **What the installation needs:**
 
-- **A server of your own** that is used for nothing else. It runs Ubuntu Server 26.04 or 26.10 on a 64-bit Intel or AMD processor and reaches the internet. We recommend 8 processors, 16 GB of memory and 60 GB of disk. The least is 4 GB of memory and 20 GB of free disk. You need a user name on it that may use `sudo`, which means that it may act as the administrator. A virtual server is fine.
-- **A GitHub account with a small test project.** GitHub is the website where your code is kept. The project needs a README, a file that describes it, and no open pull requests, which are proposed changes that wait for approval.
+- **A server of your own** that is used for nothing else. It runs Ubuntu Server 26.04 or later on a 64-bit Intel or AMD processor and reaches the internet. We recommend 8 processors, 16 GB of memory and 60 GB of disk. The least is 4 GB of memory and 20 GB of free disk.
+- **A user name on the server that may use `sudo`,** which means that it may act as the administrator.
+- A virtual server is fine.
+- **A GitHub account with a small test project.** GitHub is the website where your code is kept. The project must hold at least one file, for example a README, and should have no open pull requests, which are proposed changes that wait for approval.
 - **A Slack workspace in which you may add an app.** Slack is the chat service in which you talk to the factory.
 - **A subscription of the coding AI,** which today is Claude Code, and Claude Code installed on your own computer.
 
-The standard installation uses only free plans and free software, on a server of your own. The set-up and every request use AI tokens under your AI licence. AI tokens are the units in which a vendor counts the work of its AI.
+The set-up helps you to make whatever on this list is missing, and everything it sets up by default uses free plans and free software. The set-up and every request use AI tokens under your AI license. AI tokens are the units in which a vendor counts the work of its AI.
 
 If something in this list is not there yet, step 1 helps you to set it up. The app in Slack and the app at GitHub, through which the factory works, are made in step 1 too.
 
@@ -79,7 +81,7 @@ Do not use the page `SET-UP-WITH-PIPELINE.md`. It is for the makers.
 
 **The order of your walk.** Take one step at a time. For each one, say what it is for, do it with the person, and go on only when they have confirmed what they see.
 
-1. **State what the installation needs.** This is your first message. Say in one or two sentences what the person will have at the end. Then give the list "What the installation needs" from the top of this page, as facts and in short form, and say once: "The standard installation uses only free plans and free software. The set-up and every request use AI tokens under your AI licence." Say that you will now go through the list one thing at a time, and ask only about the first: is there a server already? Ask nothing else in this message.
+1. **State what the installation needs.** This is your first message. Say in one or two sentences what the person will have at the end. Then give the list "What the installation needs" from the top of this page, as facts and in short form, and say once: "The set-up helps you to make whatever on this list is missing, and everything it sets up by default uses free plans and free software. The set-up and every request use AI tokens under your AI license." Say that you will now go through the list one thing at a time, and ask only about the first: is there a server already? Ask nothing else in this message.
 2. **The server.** If there is one, ask for its address and the user name. The person may keep both to themselves and put them into the commands on their own. If there is none, offer to help: use the list "The server" in step 1 to choose a machine with the person, which can be a computer they own, a virtual server on it, or a server at a hosting service. The person orders or installs it.
 3. **The GitHub account and the test project.** Ask whether there is an account. If not, the person makes one at `https://github.com`, and you wait. Then ask whether there is a project that fits. If yes, ask for its name. If not, offer to make one with them: a new repository with a README.
 4. **The Slack workspace.** Ask whether there is one in which the person may add an app. If yes, ask which. If not, the person makes one at `https://slack.com`, and you wait.
@@ -92,7 +94,7 @@ Do not use the page `SET-UP-WITH-PIPELINE.md`. It is for the makers.
 11. Step 5: the questions of the installer. See "While the installer runs" below.
 12. Step 6: the person writes the first message in Slack.
 13. Step 7: the person asks for the first small change, looks at it, and decides about the approval.
-14. Say what was made and what is running, that each request from now on uses AI tokens under their AI licence, and where the page says how to switch the factory off and how to remove it. Tell the person to delete the `.pem` file from their own computer when the factory works: the server has its own copy.
+14. Say what was made and what is running, that each request from now on uses AI tokens under their AI license, and where the page says how to switch the factory off and how to remove it. Tell the person to delete the `.pem` file from their own computer when the factory works: the server has its own copy.
 
 If the conversation is interrupted, the person can paste this page again and say which step was the last one that worked.
 
@@ -139,7 +141,7 @@ Go through this table from top to bottom. For each thing, look whether you have 
 | What | How you get it | What the installer asks for |
 |---|---|---|
 | **A server** that is used for nothing else | See the list "The server" below | Nothing |
-| **A test project** at GitHub, the website where your code is kept | Make a small repository in your GitHub account. The free plan is enough. A repository is the place that holds the code of one project. It needs a README (a file that describes the project) and **no open pull requests**. A pull request is a proposed change that waits for approval | Nothing. The installer finds the repository by itself |
+| **A test project** at GitHub, the website where your code is kept | Make a small repository in your GitHub account. The free plan is enough. A repository is the place that holds the code of one project. It must hold at least one file, for example a README (a file that describes the project), and should have **no open pull requests**. A pull request is a proposed change that waits for approval | Nothing. The installer finds the repository by itself |
 | **A Slack workspace** in which you may add an app. A workspace is the place in Slack that a group of people shares | Use one that you have, or make one at `https://slack.com`. The free plan is enough | Nothing |
 | **The chat app** in Slack, through which you and the factory write to each other | Follow the page [Make the chat app in Slack](CHAT-APP.md) | Nothing yet. The installer shows the steps for the bot token and the app-level token when it asks for them |
 | **A private channel** in Slack with only you and the app in it. A channel is a shared conversation, and only invited people can see a private one | The last step of the page [Make the chat app in Slack](CHAT-APP.md). The installer asks you to invite the app when it is time | Nothing. The installer finds the channel by itself |
@@ -150,16 +152,17 @@ When the installer asks for the token of Claude Code, it shows the command `clau
 
 **The server:**
 
-- The server needs Ubuntu Server on a 64-bit Intel or AMD processor (`x86_64`). The installer was written for version 26.04 LTS, and it has been tried on a real server with version 26.10. A virtual server is fine.
+- The server needs Ubuntu Server 26.04 or later on a 64-bit Intel or AMD processor (`x86_64`).
+- A virtual server is fine.
 - Recommended: 8 processors, 16 GB of memory, 60 GB of disk. With less than 4 GB of memory, or less than 20 GB of free disk, the installer refuses. With less than 16 GB of memory it warns you and continues.
 - You need a user name on the server that may use `sudo`. `sudo` in front of a command runs that command with the rights of an administrator.
 - The server must be able to reach the internet. Nothing has to reach the server from outside, except your own sign-in.
 
 **Know this before you continue:**
 
-- The set-up, every request and every review use AI tokens under your AI licence. The factory shares the allowance of your subscription, the amount of use that it includes, with your own use of Claude Code. When the allowance is used up, requests fail until the vendor renews it. Then you ask again.
+- The set-up, every request and every review use AI tokens under your AI license. The factory shares the allowance of your subscription, the amount of use that it includes, with your own use of Claude Code. When the allowance is used up, requests fail until the vendor renews it. Then you ask again.
 - Everybody in the Slack channel you choose can start work. Begin with only yourself in it.
-- **Good to know: the AI works with the key of your coding AI.** Like every coding AI, the one in your factory holds the key it works with, just as it would on your own computer. Today that is your token of Claude Code. An AI can be misled by text it reads, so give the factory projects whose content you trust. If the key ever got out, someone could use your allowance with that vendor until you revoke it. They could not reach your code or your server with it, and it could cost you money only if you allowed the vendor to charge for use beyond your allowance. You revoke the key in your account with the vendor, and then you [give the installer a new one](#give-the-factory-a-new-key-of-the-coding-ai). We plan to keep the key away from the AI altogether.
+- **Good to know: the AI works with the key of your coding AI.** Like every coding AI, the one in your factory holds the key it works with, just as it would on your own computer. Today that is your token of Claude Code. An AI can be misled by text it reads, so give the factory projects whose content you trust.
 - Every pull request of your test project gets a security review: an AI reads the change and looks for security problems. No setting switches the review off, and the factory does not offer to merge a change (make it part of the project's main code) before the review has passed. Pull requests that are already open are reviewed too. That is why the test project should have none.
 
 ## 2. Check the server
@@ -184,7 +187,7 @@ df -h /
 timedatectl show -p NTPSynchronized
 ```
 
-**You should see:** Ubuntu 26.04 or 26.10, `x86_64`, the memory in the line `Mem:` (a server shows a little less than it was given), at least 20 GB of disk available, and `NTPSynchronized=yes`.
+**You should see:** Ubuntu 26.04 or later, `x86_64`, the memory in the line `Mem:` (a server shows a little less than it was given), at least 20 GB of disk available, and `NTPSynchronized=yes`.
 
 **ONLY IF the last line says `no`:** the server does not set its clock by the internet. This command switches that on. On the server:
 

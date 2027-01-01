@@ -4,7 +4,7 @@ This page is for a person who is setting up a Wonk Kits factory and needs the Gi
 
 GitHub is the one code host that Wonk Kits supports today. Pages for other code hosts will stand beside this one later.
 
-You need a GitHub account and a small test repository in it. A repository is the place that holds the code of one project. Yours needs a README (a file that describes the project) and no open pull requests. A pull request is a proposed change that waits for approval.
+You need a GitHub account and a small test repository in it. A repository is the place that holds the code of one project. Yours must hold at least one file, for example a README (a file that describes the project), and should have no open pull requests. A pull request is a proposed change that waits for approval.
 
 **You can follow this page in two ways:**
 
@@ -26,7 +26,7 @@ Decide these before you begin. Everything else on this page is fixed.
 | Question | What we recommend |
 |---|---|
 | **Which test repository will the factory work in first?** You do not type it into the form, but it decides the next answer | A small repository made for testing, with a README and no open pull requests. There is no standard answer, so this one must come from you |
-| **Which account does the app belong to?** It can be your own account or an organisation, which is an account at GitHub that several people share | The account that holds the test repository. In an organisation you must be an owner, or have the right to manage its apps |
+| **Which account does the app belong to?** It can be your own account or an organization, which is an account at GitHub that several people share | The account that holds the test repository. In an organization you must be an owner, or have the right to manage its apps |
 | **What is the app called?** The name must be one that nobody else at GitHub uses, with at most 34 characters | `<your name>-factory`, with your own name in front |
 | **Which web address goes into the form as the homepage?** GitHub asks for one, but the factory does not use it | The address of your own page at GitHub, `https://github.com/<your user name>` |
 
@@ -66,7 +66,7 @@ Where a step needs one of these, stop, tell the person exactly what to press or 
 
 In your browser:
 
-1. Open `https://github.com` and sign in yourself. Click your picture, then **Settings**. If the app is for an organisation, choose **Your organizations** there, then **Settings** beside the organisation. **You should see:** the settings of the account that you chose.
+1. Open `https://github.com` and sign in yourself. Click your picture, then **Settings**. If the app is for an organization, choose **Your organizations** there, then **Settings** beside the organization. **You should see:** the settings of the account that you chose.
 2. Choose **Developer settings**, **GitHub Apps**, **New GitHub App**. **You should see:** an empty form for a new app. Fill in only what the next steps name, and leave everything else in the form as it is.
 3. **GitHub App name:** type the name you chose. If GitHub says that the name is taken, choose another.
 4. **Homepage URL:** type the web address you chose.
@@ -83,7 +83,7 @@ In your browser:
    | Actions | Read-only | Reads why a build failed. The factory never starts or stops a build with it |
    | Metadata | Read-only | GitHub sets this one itself |
 
-   Choose no organisation permissions, no account permissions and no events. **You should see:** the access from this table beside each of the seven, and no access beside all others.
+   Choose no organization permissions, no account permissions and no events. **You should see:** the access from this table beside each of the seven, and no access beside all others.
 7. **Where can this GitHub App be installed?** Choose **Only on this account**.
 8. Choose **Create GitHub App**.
 
@@ -97,7 +97,7 @@ The GitHub part is now done. Go back to [the set-up page](SETUP.md).
 
 You do not have to copy or save anything now. Later, on your server, the installer asks for these things, one after the other, and shows the steps for each.
 
-All of them are on the page of your app: open `https://github.com/settings/apps` and choose **Edit** next to your app. If the app belongs to an organisation, open the settings of the organisation instead, then **Developer settings** and **GitHub Apps**.
+All of them are on the page of your app: open `https://github.com/settings/apps` and choose **Edit** next to your app. If the app belongs to an organization, open the settings of the organization instead, then **Developer settings** and **GitHub Apps**.
 
 | What, and how the installer asks for it | What it is for | Where it is | What it looks like |
 |---|---|---|---|

@@ -4,7 +4,7 @@ Wonk Kits is a software factory that you install on your own Ubuntu server. You 
 
 This is an early version for invited friends and family. On this page you download the factory and report problems.
 
-The standard installation uses only free plans and free software, on a server of your own. The set-up and every request use AI tokens under your AI licence.
+The set-up helps you to make whatever is missing, and everything it sets up by default uses free plans and free software, on a server of your own. The set-up and every request use AI tokens under your AI license.
 
 ## The easiest way to begin
 
@@ -46,4 +46,4 @@ Choose **Issues** at the top of this page, then **New issue**, and one of the fo
 
 Do not describe a security weakness in an issue. Tell it in private to the person who invited you.
 
-The [licence](LICENSE) says on what terms you may use Wonk Kits.
+The [license](LICENSE) says on what terms you may use Wonk Kits.
