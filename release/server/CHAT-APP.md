@@ -18,6 +18,15 @@ The app needs two tokens. A token is a long text that a program uses to sign in,
 
 **Never give a key to an AI assistant.** Do not paste a token, a password or a key file into the conversation with it, and do not put one into a chat, an issue or a file of a repository. You copy each key yourself, from the page that shows it straight into the installer.
 
+## First: is there room for one more app?
+
+A workspace on Slack's free plan holds 10 apps. If yours is full, Slack refuses the new app with the words "has reached its app limit", and only at the end of the form. So look first.
+
+1. Open `https://slack.com/apps/manage` and choose your workspace. **You should see:** the list of the apps that are installed, and a notice at the top if the limit is reached.
+2. If 10 apps stand there, make room in one of two ways:
+   - **Remove an app that you no longer use.** In its row, press the three dots **...** and choose **Uninstall**. Check that Slack names the app you meant before you confirm. The button is in this menu, not on the app's own page.
+   - **Make the factory's app in another workspace.** A new free workspace is made at `https://slack.com`. The private channel is then in that workspace too.
+
 ## Your choices
 
 Decide these before you begin. Everything else on this page is fixed.
@@ -37,10 +46,13 @@ The person who gave you this page wants your help with it. This part is for you.
 
 **How to work:**
 
-- First ask the person the questions under "Your choices", one in each message, and give the recommendation with it. Wait for the answer before you ask the next. Do not choose a workspace for the person, even if only one is shown.
+- First look whether the workspace has room for one more app, as the part "First: is there room for one more app?" says. Looking needs no yes. If it is full, tell the person the names of the apps that stand there and the two ways on, with your recommendation. Only the person removes an app: open the list for them and say which menu holds **Uninstall**.
+- Then ask the person the questions under "Your choices", one in each message, and give the recommendation with it. Wait for the answer before you ask the next. Do not choose a workspace for the person, even if only one is shown.
 - Then repeat the choices in one short message, together with what you are going to make: the app with its name and workspace, the block of text of step 1 that it is made from, and the channel with its name. Ask once whether you may begin.
 - **One yes for each step, not for each click.** Before a step, tell the person in a few lines what you are going to do in it from beginning to end: what will be made, with which names and where, and what you will leave to them. Ask once whether you may do it. After the yes, carry the whole step out without asking again. Then say what you did and what the person should see. Stop inside a step only for something on the list "What you must not do", or when what you find would change the result the person agreed to. A button or a page that only has another name than here is no reason to stop: take the one that plainly means the same, and say so afterwards. What you cannot do, or must not do, you give to the person: say exactly what to press or type, and wait until they say that it is done.
 - After the yes, create the app and the channel without asking again.
+- **Put the block into the box as typed or pasted text.** Slack's box does not take in a text that a script sets from outside, and the app would then be made with no rights. Before you press **Create**, check that the summary shows 10 rights and 6 events. If it shows 0, go back and put the block in again.
+- **Pressing Create opens a page with secret values.** Slack goes straight to the app's page **Basic Information**, which shows its secrets. Do not take a picture of that page and do not read it. Go at once to `https://api.slack.com/apps` and check there that the app stands in the list.
 - After each step, check that what "You should see" describes is there. If a page or an answer differs from these steps in a way that changes the result, say what you see and ask. Do not guess.
 
 **What you must not do:**
@@ -70,7 +82,7 @@ In your browser:
 1. Open `https://api.slack.com/apps` and sign in yourself. **You should see:** a page with the button **Create New App**.
 2. Choose **Create New App**, then **From a manifest**. Slack may call this choice **Paste a manifest** and show it under **From scratch**. **You should see:** a question about the workspace, or a box for the manifest. Slack asks which workspace the app is for, either before or after you paste the block. Choose your workspace when it asks.
 3. Choose **JSON** and delete what is in the box. Paste the block below. If you chose another name than `factory`, change it in both places in the block: after `"name"` and after `"display_name"`. Change nothing else. **You should see:** the block in the box, with the name you chose in both places.
-4. Choose **Next**. **You should see:** a summary of the app. Check that the workspace and the name are the ones you chose, then choose **Create**. If Slack asks you to accept terms, read them and decide yourself.
+4. Choose **Next**. **You should see:** a summary of the app with 10 rights (Slack calls them scopes) and 6 events. Slack may not repeat the name and the workspace here; they were on the page before. If the summary shows 0 rights, go back and paste the block again. Then choose **Create**. Slack opens the app's page **Basic Information**. If Slack asks you to accept terms, read them and decide yourself.
 
 ```json
 {
@@ -175,7 +187,7 @@ Most of these lines are shown by the installer on your server.
 
 | What you see | What to do |
 |---|---|
-| Slack says that your workspace has reached its app limit | A workspace on the free plan of Slack holds only a limited number of apps. Remove an app that you no longer use, or make the app in another workspace |
+| Slack says that your workspace has reached its app limit | A workspace on the free plan of Slack holds 10 apps. The part "First: is there room for one more app?" at the top of this page says how to remove one that you no longer use, or make the app in another workspace |
 | `The chat refused this key.` | Copy the whole token again. Give the bot token (`xoxb-`) to the first question and the app-level token (`xapp-`) to the second |
 | `The app lacks rights:` and a list | On the app's page, under **OAuth & Permissions**, add the rights in the list. Install the app again in your workspace and paste its new bot token |
 | `Socket Mode is not switched on, or the token lacks the right connections:write` | Socket Mode is the kind of connection that your server opens to Slack. On the app's page, switch on **Socket Mode**. Give the app-level token the right `connections:write`, or make a new token with that right. Then start the installer again |
