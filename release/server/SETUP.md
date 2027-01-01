@@ -54,7 +54,7 @@ These are all the decisions on the way. You do not have to answer them all now: 
 | **Which project at GitHub is the test project?** You can use one that you have or make a new one. A new one needs a name, and you decide whether other people can see it | Step 1 | A new, small one with a README and no open pull requests. You can choose private, so that only you see it |
 | **Which Slack workspace, which name for the app, and which channel?** | Step 1, with the page for the chat app | The name `factory`, and a new private channel with only you in it. Only you can name the workspace |
 | **Which GitHub account owns the app, which name does the app get, and which web address goes into its form?** | Step 1, with the page for the code host app | The account that holds the test project, the name `<your name>-factory`, and the address of your own page at GitHub |
-| **From which address do you download the factory?** | Step 3 | The address in the command of step 3. If `https://github.com/LucidWonk/wonk-kits-releases/releases` still stands there, it is the address you were given, which ends in `/releases`. Use no other |
+| **From which address do you download the factory?** | Step 3 | The address in the command of step 3. Use no other |
 | **Should the installation start?** The installer first shows what it is going to do | Step 4 | `yes`, after you have read it |
 | **Which channel, which person and which project?** The installer asks only when it finds more than one | Step 5 | Your private channel, yourself, and the test project |
 | **May the first change become part of the test project?** | Step 7 | Look at the change first, then decide |
