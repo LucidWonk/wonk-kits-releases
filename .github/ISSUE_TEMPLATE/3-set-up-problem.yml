@@ -1,0 +1,87 @@
+name: Set-up problem
+description: A step of the set-up, of an update or of removing the factory did not work or was not clear
+title: "Set-up: "
+labels: ["set-up problem", "from a tester"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Anyone can read what you write here,** also people you do not know and people without an account.
+
+        **Never paste a key, a token (a secret text with which a program signs in), a password, a webhook address (a web address to which programs send messages), the content of a key file or private code into this form.** If you edit your text later, the older text can still be read.
+
+        If you have pasted one by mistake, cancel it at once at the service where you made it. Deleting it here is not enough, because others may have read it already.
+
+        Did you find a security weakness, a fault that somebody could misuse? Do not describe it here. The last part of the page `docs/REPORTING.md` in this repository says whom to tell.
+  - type: dropdown
+    id: page
+    attributes:
+      label: Which page?
+      options:
+        - The set-up page
+        - The page about the chat app
+        - The page about the code host app
+        - The page about the networks (NETWORK.md)
+        - The page about removing the factory
+        - Another page (name it in the next field)
+    validations:
+      required: true
+  - type: input
+    id: step
+    attributes:
+      label: Which step?
+      description: The number or the heading of the step on the page. If the installer stopped, write the step that its last line names.
+      placeholder: "Step 7"
+    validations:
+      required: true
+  - type: textarea
+    id: saw
+    attributes:
+      label: What did you see?
+      description: The command you ran and the lines it printed. Take out every key, and put a made-up name in place of your server's name and address. Never copy a key file or the settings file. The installer's log on the server, /root/wonk-kit-set-up/log, holds more details. Copy only the lines around the fault.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: What the page said you should see, or what you understood from it.
+    validations:
+      required: true
+  - type: dropdown
+    id: server
+    attributes:
+      label: What kind of server is it?
+      options:
+        - A rented server at a hosting service
+        - A computer of your own
+        - A virtual server on a computer of your own
+        - Something else (say what in the next field)
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System and size
+      description: System and version, processors, memory, disk. Not its name or address.
+      placeholder: "Ubuntu Server 26.04, 8 processors, 16 GB, 60 GB"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      description: "The version number and the commit (the code that names one exact state of the program). Part 3 of the page docs/REPORTING.md has the command that shows them on your server."
+  - type: textarea
+    id: mended
+    attributes:
+      label: Did you solve it yourself?
+      description: If yes, what did you do? Your solution may be the best correction of the page.
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: Before you send
+      options:
+        - label: I have read my text again. It holds no key, token, password, webhook address, content of a key file or private code.
+          required: true

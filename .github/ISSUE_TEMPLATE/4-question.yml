@@ -1,0 +1,33 @@
+name: Question
+description: Something you want to know, and that is not a fault or an idea
+title: "Question: "
+labels: ["question", "from a tester"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Anyone can read what you write here,** also people you do not know and people without an account.
+
+        **Never paste a key, a token (a secret text with which a program signs in), a password, a webhook address (a web address to which programs send messages), the content of a key file or private code into this form.** If you edit your text later, the older text can still be read.
+
+        If you have pasted one by mistake, cancel it at once at the service where you made it. Deleting it here is not enough, because others may have read it already.
+
+        Did you find a security weakness, a fault that somebody could misuse? Do not describe it here. The last part of the page `docs/REPORTING.md` in this repository says whom to tell.
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want to know?
+    validations:
+      required: true
+  - type: textarea
+    id: looked
+    attributes:
+      label: Where did you look?
+      description: The page or the step, if there was one. If the answer was hard to find, we want to correct the page.
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: Before you send
+      options:
+        - label: I have read my text again. It holds no key, token, password, webhook address, content of a key file or private code.
+          required: true

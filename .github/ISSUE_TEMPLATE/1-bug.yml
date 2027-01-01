@@ -1,0 +1,73 @@
+name: Bug
+description: The factory runs, and it did something wrong or did nothing
+title: "Bug: "
+labels: ["bug", "from a tester"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Anyone can read what you write here,** also people you do not know and people without an account.
+
+        **Never paste a key, a token (a secret text with which a program signs in), a password, a webhook address (a web address to which programs send messages), the content of a key file or private code into this form.** If you edit your text later, the older text can still be read.
+
+        If you have pasted one by mistake, cancel it at once at the service where you made it. Deleting it here is not enough, because others may have read it already.
+
+        Did you find a security weakness, a fault that somebody could misuse? Do not describe it here. The last part of the page `docs/REPORTING.md` in this repository says whom to tell.
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you ask the factory?
+      description: Your message, as you wrote it. Put made-up names in place of private ones.
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What did it do?
+      description: What it answered, which card (a message with buttons) it showed, or that it did not answer.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When did you send the first message?
+      description: Date, time and time zone of your first message about this. With it we can find the right lines in a log.
+      placeholder: "2027-01-15 14:05, Europe/Paris"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version of the factory do you have?
+      description: "The version number and the commit (the code that names one exact state of the program). Part 3 of the page docs/REPORTING.md has the two commands that show them on your server."
+    validations:
+      required: true
+  - type: dropdown
+    id: again
+    attributes:
+      label: Does it happen again when you ask again?
+      description: You do not have to try. A second try uses your Claude Code allowance.
+      options:
+        - I have not tried
+        - "Yes, each time"
+        - Sometimes
+        - "No, only once"
+  - type: textarea
+    id: lines
+    attributes:
+      label: Lines of the log (the file in which the factory writes what it does), if you have them
+      description: Only the few lines around the fault, and only after you have read each one. Take out names, addresses and anything private. Never attach a whole log or your settings file.
+      render: text
+  - type: checkboxes
+    id: no-secrets
+    attributes:
+      label: Before you send
+      options:
+        - label: I have read my text again. It holds no key, token, password, webhook address, content of a key file or private code.
+          required: true
