@@ -47,7 +47,7 @@ Only a person who wants to change the factory's own code needs more. See [Option
 **Required.** GitHub is the website where your code is kept. The factory reads your code there, uploads its changes there and opens pull requests. A pull request is a proposed change that waits for approval.
 
 - **An account,** and a repository for your first requests. A repository is the place that holds the code of one project. Use a small test repository, not one that matters to you.
-- **A GitHub App** of your own. The factory signs in to GitHub with it, and it can reach only the repositories you choose. The page [Make the code host app](../release/server/CODE-HOST-APP.md) shows how to make one.
+- **A GitHub App** of your own. The factory signs in to GitHub with it, and it can reach only the repositories you choose. The page [Make the code host app at GitHub](../release/server/CODE-HOST-APP.md) shows how to make one.
 - **A branch rule** is optional but recommended. It is a setting at GitHub that says what must be true before a change may be merged, which means made part of the project. Without it, GitHub lets people merge a change that failed the review. On a private repository this may need a paid plan.
 
 If your repositories use GitHub Actions, GitHub's service for building and testing code, the factory's pull requests start those builds too. That uses the minutes of your plan.
@@ -57,7 +57,7 @@ If your repositories use GitHub Actions, GitHub's service for building and testi
 **Required.** Slack is the chat service in which you write your requests. The factory answers there and shows its approval cards there, the messages with a button by which you approve a change.
 
 - **A workspace** where you may add an app. A workspace is the place in Slack that a group of people shares.
-- **An app** of your own, with two secret texts for signing in: a bot token and an app-level token. The page [Make the chat app](../release/server/CHAT-APP.md) shows how to make one. Do not use one app for two running factories, because each message would reach only one of them.
+- **An app** of your own, with two secret texts for signing in: a bot token and an app-level token. The page [Make the chat app in Slack](../release/server/CHAT-APP.md) shows how to make one. Do not use one app for two running factories, because each message would reach only one of them.
 - **A private channel,** a conversation that only invited people can see. Start with only yourself in it. **Everyone in a channel that the factory takes requests from can start work that you pay for.** The person who asked for a change can also approve the merge of that change.
 
 ## Claude Code

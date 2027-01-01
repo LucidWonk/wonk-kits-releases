@@ -4,12 +4,25 @@ Wonk Kits is a software factory that you install on your own Ubuntu server. You 
 
 This is an early version for invited friends and family. On this page you download the factory and report problems.
 
+## The easiest way to begin
+
+Let an AI assistant on your own computer carry out the set-up with you, such as Claude Code, Claude Desktop or the desktop app of another AI. Open the assistant and give it these lines:
+
+```text
+Read the page https://github.com/LucidWonk/wonk-kits-releases/blob/main/release/server/SETUP.md
+Carry out the set-up with me, step by step. Follow its part for AI assistants exactly.
+```
+
+The assistant leads you through every step and asks before it does anything. **Never give a key to an AI assistant.** The installer asks for each key in your own terminal, the window in which you type commands, and you copy the key there yourself.
+
+You can also do every step by hand. The pages below say how.
+
 ## Read these pages first
 
 Read them in this order. The same pages are in the archive, the file you download.
 
 1. [Find a hosting solution](docs/COSTS-AND-NEEDS.md): what you need, what you pay for, and what makes the costs grow.
-2. [Set up your own factory](release/server/SETUP.md): the installation, step by step. In its first step you make two apps. [Make the chat app](release/server/CHAT-APP.md) shows the one in Slack, and [Make the code host app](release/server/CODE-HOST-APP.md) shows the one at GitHub.
+2. [Set up your own factory](release/server/SETUP.md): the installation, step by step. In its first step you make two apps. [Make the chat app in Slack](release/server/CHAT-APP.md) and [Make the code host app at GitHub](release/server/CODE-HOST-APP.md) show how.
 3. [Remove the factory from your server](release/server/TAKE-DOWN.md): how to stop using it.
 
 ## The two commands that install the factory

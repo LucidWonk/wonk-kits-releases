@@ -2,7 +2,39 @@
 
 For the person who sets up the server. It says how a run is kept from the local network (RUN-005) and where test containers run (RUN-006).
 
+**If you set up your factory with the installer, you do not have to do anything on this page.** The installer has done the sections up to "After every start". You can do the section "Look whether it holds", which tests the rules. The other sections are for a person who sets up a server by hand.
+
+**You can follow this page in two ways:**
+
+- **With an AI assistant on your own computer,** such as Claude Code, Claude Desktop or the desktop app of another AI. It can run the commands for you, after you agree to each. Give it this page and write: `Read this page and do its steps with me, one at a time. Follow its part for AI assistants exactly.` An assistant that can only chat works too: paste the whole page into it, and it tells you what to press and type.
+- **By hand.** Do the same steps yourself, in the order in which they stand here. You can skip the part for AI assistants.
+
 Do the sections in the order they stand here. Each names the machine it is done on and ends with a check and what the check must print.
+
+### If you are an AI assistant helping with this page
+
+The person who gave you this page wants your help with it. This part is for you. The set-up page, `SETUP.md`, stands in the same folder. This page is not one of its steps.
+
+**First ask the person:** was the factory set up with the installer, `set-up-server.sh`, or by hand? After the installer, do only the section "Look whether it holds", and do no other section unless the person asks for it by its name. By hand, take the sections in their order, and ask before each one whether the person wants it.
+
+**How to work:**
+
+- Do one block of commands at a time. Go on only when the person has confirmed what they see.
+- **Commands:** take one command at a time. Say what it does and on which machine it works: on the server, or on the person's own computer. Put the real values in place of the words in `< >`. If you can run commands, ask before each one, and run it only after a yes. A command for the server goes over `ssh` from the person's computer. If you cannot run commands, ask the person to type it in a terminal and to tell you what came out.
+- **Passwords:** never type a password and never ask for one. Where `ssh` or `sudo` asks for a password, give the person the exact command, and wait while they run it in their own terminal window. Do not change how the server signs people in to get round this.
+- Blocks that begin by giving a value or a command a name, such as `probe=` or `look()`, have to be typed in the same terminal as the blocks that use them.
+- **What may be pasted to you:** the commands of "Look whether it holds" show no key.
+- If a page or an answer looks different from these steps, say what you see and ask. Do not guess.
+- **When a step fails:** say what you saw. Look for it in the section itself and follow what stands there. If it is not there, stop and say so. Do not make up a command to repair it. The page `REPORTING.md` in the folder `docs` says how to report a problem.
+
+**What you must not do:**
+
+- Do not create, show, read, copy, store or type a token, a key file, a password or any other secret text, and do not open the folder `/srv/wonk-kit/keys`.
+- Do not switch off or loosen a firewall rule to make a test pass. A test that fails is a finding: tell the person, and tell them to switch the factory off until it is solved. The set-up page says how.
+- Do not leave the test containers behind. The last commands of the section take them away.
+- Do not change anything on the server that no section names.
+
+Where a step needs one of these, stop, tell the person exactly what to press or type, and wait until they say that it is done.
 
 ## What must hold
 

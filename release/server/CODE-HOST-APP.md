@@ -1,24 +1,77 @@
-# Make the code host app
+# Make the code host app at GitHub
 
 This page is for a person who is setting up a Wonk Kits factory and needs the GitHub app that the factory works through. The factory is a program on your own server that makes changes in your project. GitHub is the website where the code of your project is kept, which this page calls the code host. With an app of its own at GitHub, the factory can propose changes in the projects you choose, and it can reach no others. You make this app yourself, in your browser, and it belongs to you.
 
+GitHub is the one code host that Wonk Kits supports today. Pages for other code hosts will stand beside this one later.
+
 You need a GitHub account and a small test repository in it. A repository is the place that holds the code of one project. Yours needs a README (a file that describes the project) and no open pull requests. A pull request is a proposed change that waits for approval.
+
+**You can follow this page in two ways:**
+
+- **With an AI assistant on your own computer,** such as Claude Code, Claude Desktop or the desktop app of another AI. If it already leads you through [the set-up page](SETUP.md), it opens this page by itself. To use this page alone, give it this page and write: `Read this page and do its steps with me, one at a time. Follow its part for AI assistants exactly.` An assistant that can only chat works too: paste the whole page into it, and it tells you what to press and type.
+- **By hand.** Do the same steps yourself, in the order in which they stand here. You can skip the part for AI assistants.
 
 **Here are the steps:**
 
 1. **Create the app.** You fill in a form at GitHub and choose what the app may do.
 
-The factory also needs the App ID (the number of your app), a key file (a secret file with which the factory signs in as your app) and the installing of the app on your test repository. You do not do these on this page. The installer, the program that sets up the factory on your server, shows the steps for each of them at the moment it asks for it, so you can start the installer with no key in hand.
+The factory also needs three things that you do not do on this page: the App ID (the number of your app), a key file (a secret file with which the factory signs in as your app) and the installing of the app on your test repository. The installer, the program that sets up the factory on your server, asks for them later. The installer shows the steps for each of them at the moment it asks for it. The part [The keys you will need later](#the-keys-you-will-need-later-and-where-each-one-is) says where each one is.
+
+**Never give a key to an AI assistant.** Do not paste a token, a password or a key file into the conversation with it, and do not put one into a chat, an issue or a file of a repository. You copy each key yourself, from the page that shows it straight into the installer.
+
+## Your choices
+
+Decide these before you begin. Everything else on this page is fixed.
+
+| Question | What we recommend |
+|---|---|
+| **Which test repository will the factory work in first?** You do not type it into the form, but it decides the next answer | A small repository made for testing, with a README and no open pull requests. There is no standard answer, so this one must come from you |
+| **Which account does the app belong to?** It can be your own account or an organisation, which is an account at GitHub that several people share | The account that holds the test repository. In an organisation you must be an owner, or have the right to manage its apps |
+| **What is the app called?** The name must be one that nobody else at GitHub uses, with at most 34 characters | `<your name>-factory`, with your own name in front |
+| **Which web address goes into the form as the homepage?** GitHub asks for one, but the factory does not use it | The address of your own page at GitHub, `https://github.com/<your user name>` |
+
+## If you are an AI assistant helping with this page
+
+The person who gave you this page wants your help with it. This part is for you. This page is one step of the set-up page, `SETUP.md`, which stands in the same folder. If you lead the person through that page already, ask here only what they have not answered yet, and go back to it at the end.
+
+**The end result:** one GitHub app, in the account the person named, with the settings of step 1. Nothing more. The app is created, but it has no key file yet and is not yet installed on a repository.
+
+**How to work:**
+
+- First ask the person the questions under "Your choices", and give the recommendation with each. Wait for the answers. Do not choose an account for the person, even if only one is shown.
+- Repeat the choices in one short list and ask whether you may begin.
+- Do one numbered step at a time. What you can do yourself, in the browser or in a terminal, you do after the person agreed to it, and you say what you did. What you cannot do, or must not do, you give to the person: say exactly what to press or type, and wait until they say that it is done.
+- Before the last button, **Create GitHub App**, show the person the name, the account and the seven permissions, and ask whether you may press it.
+- If a page or an answer looks different from these steps, say what you see and ask. Do not guess.
+
+**What you must not do:**
+
+- Do not create, show, read, copy, store or type a token, a key file, a password or any other secret text. If the person gives you one, do not use or repeat it. Tell them to make it invalid at the service it came from, and to make a new one when the installer asks for it.
+- Do not look at the screen, the clipboard or the person's terminal window while a key is shown or pasted there, and do not search the person's computer for keys.
+- Do not open, read, copy or move a file whose name ends in `.pem`. The browser saves the key file of the GitHub app under such a name, mostly in the folder for downloads.
+- On the page of the app, do not open **Credentials** or **Key pairs**, and do not press **New key** or any other button that makes a private key or a client secret. GitHub may say that the app needs a private key. Leave that: the person makes it later, when the installer asks for it.
+- Do not open **Install App** and do not press **Install**. The person installs the app later, when the installer asks for it, and only on the test repository.
+- Do not sign in for the person, and do not confirm a sign-in or a code. GitHub may ask for the password once more on the way.
+- Do not accept terms or conditions for the person. This includes a button whose text says that pressing it accepts terms.
+- Do not give the app any permission that is not in the table of step 1, and do not change or delete any other app, repository or setting. The last part of this page, about a rule for the main branch, is optional and not a part of these steps.
+
+Where a step needs one of these, stop, tell the person exactly what to press or type, and wait until they say that it is done.
+
+**At the end,** tell the person:
+
+- what was made: the name of the app and the account it belongs to;
+- what is left for them: to go on with the set-up page, `SETUP.md`. Its installer asks later for the App ID, the key file and the installing of the app. They copy the key file from their own computer into the installer themselves, without you.
 
 ## 1. Create the app
 
-In your browser, on GitHub:
+In your browser:
 
-1. Click your picture, then **Settings**, **Developer settings**, **GitHub Apps**, **New GitHub App**. If the repository belongs to an organisation, begin at the settings of the organisation.
-2. **GitHub App name:** type any name that nobody else uses, for example `<your name>-factory`.
-3. **Homepage URL:** type any web address of yours. GitHub asks for one, but the factory does not use it.
-4. **Webhook:** remove the tick from **Active**. A webhook is a message that GitHub sends to a server. The factory asks GitHub by itself, so GitHub does not have to reach your server.
-5. **Repository permissions:** these say what the app may do in a repository. Set these seven, and nothing else:
+1. Open `https://github.com` and sign in yourself. Click your picture, then **Settings**. If the app is for an organisation, choose **Your organizations** there, then **Settings** beside the organisation. **You should see:** the settings of the account that you chose.
+2. Choose **Developer settings**, **GitHub Apps**, **New GitHub App**. **You should see:** an empty form for a new app. Fill in only what the next steps name, and leave everything else in the form as it is.
+3. **GitHub App name:** type the name you chose. If GitHub says that the name is taken, choose another.
+4. **Homepage URL:** type the web address you chose.
+5. **Webhook:** remove the tick from **Active**. A webhook is a message that GitHub sends to a server. The factory asks GitHub by itself, so GitHub does not have to reach your server. **You should see:** no tick beside **Active**.
+6. **Repository permissions:** these say what the app may do in a repository. Set these seven, and nothing else:
 
    | Permission | Access | What the factory does with it |
    |---|---|---|
@@ -30,15 +83,29 @@ In your browser, on GitHub:
    | Actions | Read-only | Reads why a build failed. The factory never starts or stops a build with it |
    | Metadata | Read-only | GitHub sets this one itself |
 
-   Choose no organisation permissions, no account permissions and no events.
-6. **Where can this GitHub App be installed?** Choose **Only on this account**.
-7. Choose **Create GitHub App**.
+   Choose no organisation permissions, no account permissions and no events. **You should see:** the access from this table beside each of the seven, and no access beside all others.
+7. **Where can this GitHub App be installed?** Choose **Only on this account**.
+8. Choose **Create GitHub App**.
 
-**You should see:** the page of your new app.
+**You should see:** the page of your new app. GitHub may say there that the app needs a private key. You do not have to make one now: the installer tells you when it is time.
 
-> **How to undo this step:** on the app's page, choose **Advanced**, then **Delete GitHub App**. The app's key stops working at once.
+> **How to undo this step:** on the app's page, choose **Advanced**, then **Delete GitHub App**. If the app has a key by then, the key stops working at once.
 
-The GitHub part is now done. Go back to [the set-up page](SETUP.md). The installer shows the steps for the App ID, the key file and the installing of the app when it asks for them.
+The GitHub part is now done. Go back to [the set-up page](SETUP.md).
+
+## The keys you will need later, and where each one is
+
+You do not have to copy or save anything now. Later, on your server, the installer asks for these things, one after the other, and shows the steps for each.
+
+All of them are on the page of your app: open `https://github.com/settings/apps` and choose **Edit** next to your app. If the app belongs to an organisation, open the settings of the organisation instead, then **Developer settings** and **GitHub Apps**.
+
+| What, and how the installer asks for it | What it is for | Where it is | What it looks like |
+|---|---|---|---|
+| **The App ID.** `App ID of your code host app` | It tells GitHub which app is signing in. It is not secret | Under **About** | A number |
+| **The key file.** `Key file of your code host app` | The factory signs in as your app with it. **It is secret** | Under **Credentials**, in the part **Key pairs**. You make it there with **New key** when the installer asks, and your browser saves it on your computer | A file whose name ends in `.pem`. Its text begins with a line `-----BEGIN` and ends with a line `-----END` |
+| **The installing on your test repository.** `Press Enter when the app is installed on your test repository` | The app can reach only the repositories it is installed on. This is not a key, and you copy nothing | In the left menu, **Install App**, then **Install** next to your account. Choose **Only select repositories** and pick your test repository | Nothing to paste. You press Enter in the installer |
+
+You copy the App ID from its page into the installer. For the key file, you open the file in a text editor and copy all of its text straight into the installer. When you paste that text, nothing appears on the screen. That is on purpose, so that nobody can read it there.
 
 ## If something does not work
 

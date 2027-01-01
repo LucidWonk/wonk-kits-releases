@@ -1,17 +1,65 @@
-# Make the chat app
+# Make the chat app in Slack
 
 This page is for a person who is setting up a Wonk Kits factory and needs the Slack app that the factory works through. The factory is a program on your own server that makes changes in your project. You and the factory write to each other in Slack, a chat service, and Slack lets a program take part only through an app. You make this app yourself, in your browser, and it belongs to you.
 
-You need a Slack workspace in which you may add apps. A workspace is the place in Slack that a group of people shares.
+Slack is the one chat service that Wonk Kits supports today. Pages for other chat services will stand beside this one later.
+
+**You can follow this page in two ways:**
+
+- **With an AI assistant on your own computer,** such as Claude Code, Claude Desktop or the desktop app of another AI. If it already leads you through [the set-up page](SETUP.md), it opens this page by itself. To use this page alone, give it this page and write: `Read this page and do its steps with me, one at a time. Follow its part for AI assistants exactly.` An assistant that can only chat works too: paste the whole page into it, and it tells you what to press and type.
+- **By hand.** Do the same steps yourself, in the order in which they stand here. You can skip the part for AI assistants.
 
 **Here are the steps:**
 
 1. **Create the app.** You paste a prepared description of the app, and Slack makes the app from it.
 2. **Create the channel.** You make a private conversation for you and the app.
 
-The app needs two tokens. A token is a long text that a program uses to sign in, as a person uses a password. You do not make them on this page. The installer shows the steps for each token at the moment it asks for it, so you can start the installer with no token in hand. The installer is the program that sets up the factory on your server.
+The app needs two tokens. A token is a long text that a program uses to sign in, as a person uses a password. You do not need them for these steps. The installer, the program that sets up the factory on your server, asks for them later. The installer shows the steps for each token at the moment it asks for it. The part [The keys you will need later](#the-keys-you-will-need-later-and-where-each-one-is) says where each one is.
 
-**Never paste a token into a chat, an issue or a file of a repository.** Give it only to the installer.
+**Never give a key to an AI assistant.** Do not paste a token, a password or a key file into the conversation with it, and do not put one into a chat, an issue or a file of a repository. You copy each key yourself, from the page that shows it straight into the installer.
+
+## Your choices
+
+Decide these before you begin. Everything else on this page is fixed.
+
+| Question | What we recommend |
+|---|---|
+| **Which Slack workspace is the app for?** A workspace is the place in Slack that a group of people shares. You must be allowed to add apps in it | A workspace of your own, or one in which you may try things. There is no standard answer, so this one must come from you |
+| **What is the app called?** You write this name with an `@` in front when you ask the factory for something | `factory` |
+| **Which channel will you use to ask for work?** A channel is a shared conversation in Slack. You can make a new private channel, or use a private channel that you already have and in which you are the only person | A new private channel |
+| **What is the new channel called?** Slack wants small letters and no spaces | Any name that is free in your workspace, for example `factory-work` |
+
+## If you are an AI assistant helping with this page
+
+The person who gave you this page wants your help with it. This part is for you. This page is one step of the set-up page, `SETUP.md`, which stands in the same folder. If you lead the person through that page already, ask here only what they have not answered yet, and go back to it at the end.
+
+**The end result:** one Slack app, made from the block of text in step 1, in the workspace the person named, and one private channel with only that person in it. Nothing more. The app is created, but not yet installed in the workspace.
+
+**How to work:**
+
+- First ask the person the questions under "Your choices", and give the recommendation with each. Wait for the answers. Do not choose a workspace for the person, even if only one is shown.
+- Repeat the choices in one short list and ask whether you may begin.
+- Do one numbered step at a time. What you can do yourself, in the browser or in a terminal, you do after the person agreed to it, and you say what you did. What you cannot do, or must not do, you give to the person: say exactly what to press or type, and wait until they say that it is done.
+- Before you press **Create** for the app, show the person the name and the workspace, and ask whether you may press it. Ask once more before you create the channel.
+- After each step, check that what "You should see" describes is there. If a page or an answer looks different from these steps, say what you see and ask. Do not guess.
+
+**What you must not do:**
+
+- Do not create, show, read, copy, store or type a token, a key file, a password or any other secret text. If the person gives you one, do not use or repeat it. Tell them to make it invalid at the service it came from, and to make a new one when the installer asks for it.
+- Do not look at the screen, the clipboard or the person's terminal window while a key is shown or pasted there, and do not search the person's computer for keys.
+- Do not open the page **OAuth & Permissions** of the app. It shows the bot token once the app is installed.
+- Do not press **Install to Workspace**. It installs the app and makes the bot token. The person does this later, when the installer asks for that token.
+- On the page **Basic Information**, do not press a button that begins with **Generate**, which makes an app-level token, and do not press a button that shows a hidden text.
+- Do not sign in for the person, and do not confirm a sign-in or a code.
+- Do not accept terms or conditions for the person. This includes a button whose text says that pressing it accepts terms.
+- Do not use another workspace than the one the person named, do not invite anybody to the channel, and do not change or delete any other app, channel or setting.
+
+Where a step needs one of these, stop, tell the person exactly what to press or type, and wait until they say that it is done.
+
+**At the end,** tell the person:
+
+- what was made: the name of the app, the workspace and the name of the channel;
+- what is left for them: to go on with the set-up page, `SETUP.md`. Its installer asks later for the two tokens, and then for the app to be invited to the channel. They copy the tokens from Slack into the installer themselves, without you.
 
 ## 1. Create the app
 
@@ -19,9 +67,10 @@ Slack can make an app from a manifest, a description of the whole app in one blo
 
 In your browser:
 
-1. Open `https://api.slack.com/apps` and sign in.
-2. Choose **Create New App**, then **From a manifest**. Slack asks which workspace the app is for, either before or after you paste the block. Choose your workspace when it asks.
-3. Choose **JSON**, delete what is in the box, paste the block below and confirm. The app is named `factory`. If you want another name, change it in both places in the block first.
+1. Open `https://api.slack.com/apps` and sign in yourself. **You should see:** a page with the button **Create New App**.
+2. Choose **Create New App**, then **From a manifest**. **You should see:** a question about the workspace, or a box for the manifest. Slack asks which workspace the app is for, either before or after you paste the block. Choose your workspace when it asks.
+3. Choose **JSON** and delete what is in the box. Paste the block below. If you chose another name than `factory`, change it in both places in the block: after `"name"` and after `"display_name"`. Change nothing else. **You should see:** the block in the box, with the name you chose in both places.
+4. Choose **Next**. **You should see:** a summary of the app. Check that the workspace and the name are the ones you chose, then choose **Create**. If Slack asks you to accept terms, read them and decide yourself.
 
 ```json
 {
@@ -69,21 +118,39 @@ In your browser:
 }
 ```
 
-**You should see:** the page of your new app, with its name at the top.
+**You should see:** the page of your new app, with its name at the top. Slack may offer to install the app now. You do not have to: the installer tells you when it is time.
 
 > **How to undo this step:** on the app's page, choose **Basic Information**. At the bottom, choose **Delete App**.
 
 ## 2. Create the channel
 
-A channel is a shared conversation in Slack. The factory takes requests from the channel you choose. Everybody in that channel can start work that uses your Claude Code account (the account of the coding AI), so begin with a channel in which you are the only person.
+The factory takes requests from the channel you choose. Everybody in that channel can start work that uses your Claude Code account (the account of the coding AI), so begin with a channel in which you are the only person.
 
-In Slack, create a **private** channel with only you in it. Other people cannot see a private channel unless they are invited.
+If you chose a private channel that you already have, check that you are the only person in it. This step is then done. To make a new one:
+
+1. Open Slack itself, in the app or in your browser, in the same workspace. **You should see:** the list of your channels at the side.
+2. Press the plus sign in that list and choose to create a channel. If Slack offers templates, take a blank channel. **You should see:** a box for the name.
+3. Type the name you chose, and set the channel to **private**. Other people cannot see a private channel unless they are invited.
+4. Create the channel. If Slack asks whom to add, add nobody.
 
 **You should see:** the new channel in your list, with a lock beside its name.
 
 You do not invite the app to the channel now. Slack lets you invite the app only after the app is installed in your workspace, and the installer has a step for that. When the installer finds the app in no channel, it asks you to invite it and shows the line to type.
 
-The Slack part is now done. Go back to [the set-up page](SETUP.md). The installer shows the steps for the bot token and for the app-level token when it asks for them. It finds the channel and your own member ID (the code by which Slack knows you) by itself.
+The Slack part is now done. Go back to [the set-up page](SETUP.md).
+
+## The keys you will need later, and where each one is
+
+You do not have to copy or save anything now. Later, on your server, the installer asks for these two keys, one after the other, and shows the steps for each. You then copy the key straight from the page in Slack into the installer. When you paste it, nothing appears on the screen. That is on purpose, so that nobody can read it there.
+
+Both are on the page of your app: open `https://api.slack.com/apps` and choose your app.
+
+| Key, and how the installer asks for it | What it is for | Where it is | What it looks like |
+|---|---|---|---|
+| **The bot token.** `Bot token of your chat app` | The factory reads and writes messages with it | In the left menu, **OAuth & Permissions**, under **Bot User OAuth Token**. It is there only after you have installed the app in your workspace with **Install to Workspace** | A long text that begins with `xoxb-` |
+| **The app-level token.** `App-level token of your chat app` | The factory opens its connection to Slack with it | In the left menu, **Basic Information**, under **App-Level Tokens**. You make it there when the installer asks, and give it the right `connections:write` | A long text that begins with `xapp-` |
+
+The installer finds the channel by itself. It also finds your own member ID, the code by which Slack knows you, and asks only if several people are in the channel.
 
 ## What each right is for
 
