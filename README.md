@@ -4,6 +4,8 @@ Wonk Kits is a software factory that you install on your own Ubuntu server. You 
 
 This is an early version for invited friends and family. On this page you download the factory and report problems.
 
+The standard installation uses only free plans and free software, on a server of your own. The set-up and every request use AI tokens under your AI licence.
+
 ## The easiest way to begin
 
 Let an AI assistant on your own computer carry out the set-up with you, such as Claude Code, Claude Desktop or the desktop app of another AI. Open the assistant and give it these lines:
@@ -21,7 +23,7 @@ You can also do every step by hand. The pages below say how.
 
 Read them in this order. The same pages are in the archive, the file you download.
 
-1. [Find a hosting solution](docs/COSTS-AND-NEEDS.md): what you need, what you pay for, and what makes the costs grow.
+1. [Find a hosting solution](docs/COSTS-AND-NEEDS.md): what you need, and how to choose a server. You do not have to read it first.
 2. [Set up your own factory](release/server/SETUP.md): the installation, step by step. In its first step you make two apps. [Make the chat app in Slack](release/server/CHAT-APP.md) and [Make the code host app at GitHub](release/server/CODE-HOST-APP.md) show how.
 3. [Remove the factory from your server](release/server/TAKE-DOWN.md): how to stop using it.
 

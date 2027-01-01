@@ -1,20 +1,20 @@
 # Find a hosting solution
 
-This page is for a person who is thinking about setting up a Wonk Kits factory. It lists what you need, what you will pay for, and what makes the costs grow. A factory is a program on your own server: you ask for a change to your project in a Slack channel, a coding AI makes the change, and the factory checks it and asks for your approval.
+This page is for a person who is thinking about setting up a Wonk Kits factory. It lists what you need, helps you to choose a server, and says what uses your AI tokens. A factory is a program on your own server: you ask for a change to your project in a Slack channel, a coding AI makes the change, and the factory checks it and asks for your approval.
 
-The factory runs on your own server and with your own accounts. You choose which parts are switched on, and you can switch the factory off at any time. Read this page before the first step of [the set-up page](../release/server/SETUP.md).
+The factory runs on your own server and with your own accounts. You choose which parts are switched on, and you can switch the factory off at any time. To install the factory, follow [the set-up page](../release/server/SETUP.md). You do not have to read this page first.
 
-This page names no prices, because prices change. See the price page of each vendor (the company that sells the service).
+The standard installation uses only free plans and free software, on a server of your own. The set-up and every request use AI tokens under your AI licence. AI tokens are the units in which a vendor counts the work of its AI. If you rent a server, you pay its hosting service as usual.
 
 ## The short list
 
-| What | Needed for a first answer? | How you pay |
+| What | Needed for a first answer? | What is enough |
 |---|---|---|
-| A Linux server | Required | By the month, or your own machine |
-| A GitHub account and an app at GitHub | Required | See GitHub's plans. You make the app in your account |
-| A Slack workspace and an app in Slack | Required | See Slack's plans |
-| Claude Code, the coding AI | Required | By subscription |
-| Your own copy of the factory's code, an image store, a build machine and a pipeline | Only if you change the factory itself | See each vendor's price page |
+| A Linux server | Required | A computer of your own, a virtual server, or a rented one |
+| A GitHub account and an app at GitHub | Required | The free plan. You make the app in your account |
+| A Slack workspace and an app in Slack | Required | The free plan |
+| Claude Code, the coding AI | Required | A subscription |
+| Your own copy of the factory's code, an image store, a build machine and a pipeline | Only if you change the factory itself | See the part "Optional parts" below |
 | A second reviewer | Optional | A separate account with another vendor |
 | An alarm address, a notes repository, a speech service | Optional | Depends on what you choose |
 
@@ -32,7 +32,7 @@ The rest of this page explains each of these.
 
 **Use a server that is used for nothing else.** The factory's user on the server may control Docker, the program that runs the containers. On Linux, a user who controls Docker can do as much as the administrator.
 
-A rented server costs money from the day you make it, also when the factory does nothing.
+A hosting service charges for a rented server as long as it exists, also while the factory does nothing.
 
 ## The factory's program: nothing to build
 
@@ -58,17 +58,17 @@ If your repositories use GitHub Actions, GitHub's service for building and testi
 
 - **A workspace** where you may add an app. A workspace is the place in Slack that a group of people shares.
 - **An app** of your own, with two secret texts for signing in: a bot token and an app-level token. The page [Make the chat app in Slack](../release/server/CHAT-APP.md) shows how to make one. Do not use one app for two running factories, because each message would reach only one of them.
-- **A private channel,** a conversation that only invited people can see. Start with only yourself in it. **Everyone in a channel that the factory takes requests from can start work that you pay for.** The person who asked for a change can also approve the merge of that change.
+- **A private channel,** a conversation that only invited people can see. Start with only yourself in it. **Everyone in a channel that the factory takes requests from can start work that uses your AI tokens.** The person who asked for a change can also approve the merge of that change.
 
 ## Claude Code
 
 **Required.** Claude Code is the coding AI that makes the changes. It also does the reviews. Its use grows with every request.
 
-There are two ways to pay for Claude Code:
+There are two kinds of licence for Claude Code. The installer takes the first:
 
 | | Subscription | API key |
 |---|---|---|
-| How you pay | A fixed amount for a period | For what is used |
+| How it is charged | A fixed amount for a period | By use |
 | When it runs out | Work fails until the limit of the subscription resets | Depends on the limit you set with the vendor |
 | Who it is for | One person | Also for a team |
 | How to set it up | The set-up page shows it: `claude setup-token` | Not possible with the installer yet. It asks for the token of a subscription only |
@@ -110,7 +110,7 @@ A change to documentation only passes without a review by the AI. When a review 
 
 **The first day can use more than you expect.** A new factory has no record of old reviews. It reviews every pull request that is open at that moment in each project with a channel. Close old pull requests first, or begin with a test repository that has none. If you named your own copy of the factory's code in the settings, the factory also makes one release review of that copy.
 
-**No typical figure is known.** Nobody has yet measured what an average request or review uses. In Slack, the Home tab of the factory's app shows today's runs and a cost. That cost is an estimate by the coding AI itself. With a subscription it is not a bill.
+**No typical figure is known.** Nobody has yet measured what an average request or review uses. In Slack, the Home tab of the factory's app shows today's runs and a cost. That figure is an estimate by the coding AI itself. With a subscription it is not a bill.
 
 ## When the subscription reaches its limit
 
@@ -125,9 +125,9 @@ When your allowance is used up, the factory's work fails until the vendor resets
 
 Our tests cover this, but it has not yet been seen in real use. If the vendor changes the words of its message, the factory treats a used-up allowance like any other failure.
 
-With an API key there is no such reset. Set a spending limit with the vendor before you start the factory for the first time. The factory has no money limit of its own for ordinary requests and reviews.
+This part is about a subscription, which is what the installer takes. An API key has no such reset. Who uses one sets a spending limit with the vendor, because the factory has no limit of its own for ordinary requests and reviews.
 
-## How to keep the costs of the first days small
+## How to use few AI tokens in the first days
 
 1. Use a private channel with only you in it.
 2. Use a small test repository with no open pull requests.
@@ -146,4 +146,4 @@ A changed setting takes effect after a restart of the factory.
 
 ## When you stop using the factory
 
-When you switch the factory off, it no longer uses Claude Code. You still pay for the server, the subscription and any optional service you added. End each of those with its vendor, and cancel the keys at the services where you made them. The page [Remove the factory from your server](../release/server/TAKE-DOWN.md) shows how to remove the factory itself.
+When you switch the factory off, it no longer uses Claude Code. A subscription, a rented server and any optional service you added go on until you end them with their vendor. Cancel the keys at the services where you made them. The page [Remove the factory from your server](../release/server/TAKE-DOWN.md) shows how to remove the factory itself.

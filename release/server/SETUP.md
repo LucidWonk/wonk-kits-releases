@@ -18,9 +18,21 @@ Wonk Kits is a software factory: a program that takes your requests in a Slack c
 
 **Never give a key to an AI assistant.** Do not paste a token, a password or a key file into the conversation with it, and do not put one into a chat, an issue or a file of a repository. The installer, the program that sets up the server, asks for each key. You start the installer yourself, in your own terminal, the window in which you type commands. You copy each key yourself, from the page that shows it straight into that window.
 
+**What the installation needs:**
+
+- **A server of your own** that is used for nothing else. It runs Ubuntu Server 26.04 or 26.10 on a 64-bit Intel or AMD processor and reaches the internet. We recommend 8 processors, 16 GB of memory and 60 GB of disk. The least is 4 GB of memory and 20 GB of free disk. You need a user name on it that may use `sudo`, which means that it may act as the administrator. A virtual server is fine.
+- **A GitHub account with a small test project.** GitHub is the website where your code is kept. The project needs a README, a file that describes it, and no open pull requests, which are proposed changes that wait for approval.
+- **A Slack workspace in which you may add an app.** Slack is the chat service in which you talk to the factory.
+- **A subscription of the coding AI,** which today is Claude Code, and Claude Code installed on your own computer.
+- **Some time in your browser.** We have not measured how long the set-up takes. Most of it is done in your browser before the installer starts. You can stop after any step and go on later.
+
+The standard installation uses only free plans and free software, on a server of your own. The set-up and every request use AI tokens under your AI licence. AI tokens are the units in which a vendor counts the work of its AI.
+
+If something in this list is not there yet, step 1 helps you to set it up. The app in Slack and the app at GitHub, through which the factory works, are made in step 1 too.
+
 **Here are the steps to get started:**
 
-1. **Get these ready.** You need a server, a small test project at GitHub, an app in Slack, an app at GitHub, and Claude Code installed on your own computer. No key has to be ready yet. This step takes the longest. You do most of it in your browser.
+1. **Get these ready.** You go through what the installation needs, one thing at a time, and set up what is not there yet. Then you make the two apps. No key has to be ready yet. This step takes the longest.
 2. **Check the server.** Five commands show whether the server is fit for the factory.
 3. **Download the factory.** One command downloads the factory to the server and unpacks it.
 4. **Start the installer.** The installer is a program that sets up the server for you. You start it with one command.
@@ -42,7 +54,7 @@ These are all the decisions on the way. You do not have to answer them all now: 
 | **Which project at GitHub is the test project?** You can use one that you have or make a new one. A new one needs a name, and you decide whether other people can see it | Step 1 | A new, small one with a README and no open pull requests. You can choose private, so that only you see it |
 | **Which Slack workspace, which name for the app, and which channel?** | Step 1, with the page for the chat app | The name `factory`, and a new private channel with only you in it. Only you can name the workspace |
 | **Which GitHub account owns the app, which name does the app get, and which web address goes into its form?** | Step 1, with the page for the code host app | The account that holds the test project, the name `<your name>-factory`, and the address of your own page at GitHub |
-| **From which address do you download the factory?** | Step 3 | `https://github.com/LucidWonk/wonk-kits-releases/releases`. Use no other |
+| **From which address do you download the factory?** | Step 3 | The address in the command of step 3. If `https://github.com/LucidWonk/wonk-kits-releases/releases` still stands there, it is the address you were given, which ends in `/releases`. Use no other |
 | **Should the installation start?** The installer first shows what it is going to do | Step 4 | `yes`, after you have read it |
 | **Which channel, which person and which project?** The installer asks only when it finds more than one | Step 5 | Your private channel, yourself, and the test project |
 | **May the first change become part of the test project?** | Step 7 | Look at the change first, then decide |
@@ -61,32 +73,35 @@ The person who gave you this page wants you to carry it out with them. This part
 | `CODE-HOST-APP.md` | Makes the app at GitHub | Step 1 |
 | `TAKE-DOWN.md` | Removes the factory from the server | Only when the person wants to remove it |
 | `NETWORK.md` | Tests the rules that keep the factory's work away from the person's network | Only when the person asks for that test, after step 7 |
-| `docs/COSTS-AND-NEEDS.md` | Says what is needed and what costs money | Before step 1, if the person has not read it |
+| `docs/COSTS-AND-NEEDS.md` | Helps to choose a server, and describes the optional parts | Only when the person has no server yet, or asks about an optional part |
 | `docs/REPORTING.md` | Says how to report a problem | When something fails and this page has no answer |
 
 Do not use the page `SET-UP-WITH-PIPELINE.md`. It is for the makers.
 
 **The order of your walk.** Take one step at a time. For each one, say what it is for, do it with the person, and go on only when they have confirmed what they see.
 
-1. Ask what is there already: a server, a GitHub account, a Slack workspace, a subscription of Claude Code, and the download address. Ask whether they have read what the factory costs.
-2. Go through the list "Know this before you continue" in step 1. Leave no point out. Ask whether the person wants to go on.
-3. The server: compare it with the list "The server" in step 1. Ask for its address and the user name. The person may keep both to themselves and put them into the commands on their own.
-4. The test project at GitHub: choose it or make it.
-5. The chat app and the private channel, with `CHAT-APP.md`.
-6. The code host app, with `CODE-HOST-APP.md`.
-7. Claude Code on the person's own computer, by the page that step 1 names. It has to be installed, and its token is not made yet.
+1. **State what the installation needs.** This is your first message. Say in one or two sentences what the person will have at the end. Then give the list "What the installation needs" from the top of this page, as facts and in short form, and say once: "The standard installation uses only free plans and free software. The set-up and every request use AI tokens under your AI licence." Say that you will now go through the list one thing at a time, and ask only about the first: is there a server already? Ask nothing else in this message.
+2. **The server.** If there is one, ask for its address and the user name. The person may keep both to themselves and put them into the commands on their own. If there is none, offer to help: use the list "The server" in step 1 to choose a machine with the person, which can be a computer they own, a virtual server on it, or a server at a hosting service. The person orders or installs it.
+3. **The GitHub account and the test project.** Ask whether there is an account. If not, the person makes one at `https://github.com`, and you wait. Then ask whether there is a project that fits. If yes, ask for its name. If not, offer to make one with them: a new repository with a README.
+4. **The Slack workspace.** Ask whether there is one in which the person may add an app. If yes, ask which. If not, the person makes one at `https://slack.com`, and you wait.
+5. **The coding AI.** Ask whether the person has a subscription of Claude Code. If not, they take one out themselves, and you wait. Then ask whether Claude Code is installed on their own computer. If it is not, offer to help, by the page that step 1 names. Its token is not made yet.
+6. **What to know.** Tell the person the points of the list "Know this before you continue" in step 1, briefly and calmly. Leave no point out. Ask whether you may go on.
+7. **The chat app and the private channel,** with `CHAT-APP.md`. Then **the code host app,** with `CODE-HOST-APP.md`.
 8. Step 2: the person signs in to the server once in their own terminal window, so that their computer knows the server. Then check the server.
 9. Step 3: the download. Its command uses `sudo`, so it may ask for a password.
 10. Step 4: the person starts the installer in their own terminal, reads what it is going to do, and decides about the `yes`.
 11. Step 5: the questions of the installer. See "While the installer runs" below.
 12. Step 6: the person writes the first message in Slack.
 13. Step 7: the person asks for the first small change, looks at it, and decides about the approval.
-14. Say what was made and what is running, what goes on costing money, and where the page says how to switch the factory off and how to remove it. Tell the person to delete the `.pem` file from their own computer when the factory works: the server has its own copy.
+14. Say what was made and what is running, that each request from now on uses AI tokens under their AI licence, and where the page says how to switch the factory off and how to remove it. Tell the person to delete the `.pem` file from their own computer when the factory works: the server has its own copy.
 
 If the conversation is interrupted, the person can paste this page again and say which step was the last one that worked.
 
 **How to work:**
 
+- Ask one thing in each message, and wait for the answer. Do not send a list of questions, and do not offer a menu of combined answers.
+- Say what is needed as a fact before you ask whether it is there. If it is there, take what you need to know and go on. If it is not, offer to help, and do it with the steps of this page.
+- Do not ask whether the person has read a page. Tell them what they need from it when its step comes.
 - Ask for a choice when its step comes, and give the recommendation with it. Do not choose for the person.
 - Do one numbered step at a time. What you can do yourself, in the browser or in a terminal, you do after the person agreed to it, and you say what you did. What you cannot do, or must not do, you give to the person: say exactly what to press or type, and wait until they say that it is done.
 - **Commands:** take one command at a time. Say what it does and on which machine it works: on the server, or on the person's own computer. Put the real values in place of the words in `< >`. If you can run commands, ask before each one, and run it only after a yes. A command for the server goes over `ssh` from the person's computer. If you cannot run commands, ask the person to type it in a terminal and to tell you what came out.
@@ -120,18 +135,19 @@ Where a step needs one of these, stop, tell the person exactly what to press or 
 
 ## 1. Get these ready
 
-Have everything in this list before you start the installer. You make the two apps yourself, and you need Claude Code on your own computer. You do not need any key yet. The installer shows the steps for each key at the moment it asks for the key. The keys are secret: the two tokens of the Slack app, the key file of the GitHub app and the token of Claude Code. A token is a long text that a program uses to sign in, as a person uses a password. Copy each one straight into the installer when it asks. If you have to keep one in between, keep it in your password manager.
+Go through this table from top to bottom. For each thing, look whether you have it already. If not, set it up as the second column says. You need all of them before you start the installer. You do not need any key yet. The installer shows the steps for each key at the moment it asks for the key. The keys are secret: the two tokens of the Slack app, the key file of the GitHub app and the token of Claude Code. A token is a long text that a program uses to sign in, as a person uses a password. Copy each one straight into the installer when it asks. If you have to keep one in between, keep it in your password manager.
 
 | What | How you get it | What the installer asks for |
 |---|---|---|
 | **A server** that is used for nothing else | See the list "The server" below | Nothing |
-| **A test project** at GitHub, the website where your code is kept | Make a small repository in your GitHub account. A repository is the place that holds the code of one project. It needs a README (a file that describes the project) and **no open pull requests**. A pull request is a proposed change that waits for approval | Nothing. The installer finds the repository by itself |
+| **A test project** at GitHub, the website where your code is kept | Make a small repository in your GitHub account. The free plan is enough. A repository is the place that holds the code of one project. It needs a README (a file that describes the project) and **no open pull requests**. A pull request is a proposed change that waits for approval | Nothing. The installer finds the repository by itself |
+| **A Slack workspace** in which you may add an app. A workspace is the place in Slack that a group of people shares | Use one that you have, or make one at `https://slack.com`. The free plan is enough | Nothing |
 | **The chat app** in Slack, through which you and the factory write to each other | Follow the page [Make the chat app in Slack](CHAT-APP.md) | Nothing yet. The installer shows the steps for the bot token and the app-level token when it asks for them |
 | **A private channel** in Slack with only you and the app in it. A channel is a shared conversation, and only invited people can see a private one | The last step of the page [Make the chat app in Slack](CHAT-APP.md). The installer asks you to invite the app when it is time | Nothing. The installer finds the channel by itself |
 | **The code host app** at GitHub, with which the factory signs in to your test project | Follow the page [Make the code host app at GitHub](CODE-HOST-APP.md) | Nothing yet. The installer shows the steps for the App ID and the key file when it asks for them |
-| **Claude Code**, the coding AI that does the work, installed on your own computer | Follow the page `https://code.claude.com/docs/en/authentication` | Nothing yet. The installer shows the step that makes its token when it asks for it |
+| **Claude Code**, the coding AI that does the work, by subscription and installed on your own computer | Follow the page `https://code.claude.com/docs/en/authentication` | Nothing yet. The installer shows the step that makes its token when it asks for it |
 
-When the installer asks for the token of Claude Code, it shows the command `claude setup-token`, which you run on your own computer and not on the server. The command opens a page in your browser for you to confirm, then prints the token once. The installer takes this kind of token only. It does not ask for an API key, which is the other way to pay for Claude Code.
+When the installer asks for the token of Claude Code, it shows the command `claude setup-token`, which you run on your own computer and not on the server. The command opens a page in your browser for you to confirm, then prints the token once. The installer takes this kind of token only, the one of a subscription. It does not take an API key, which is another kind of key for Claude Code.
 
 **The server:**
 
@@ -142,7 +158,7 @@ When the installer asks for the token of Claude Code, it shows the command `clau
 
 **Know this before you continue:**
 
-- Every request and every review uses your account of Claude Code, and may cost money.
+- The set-up, every request and every review use AI tokens under your AI licence. The factory shares the allowance of your subscription, the amount of use that it includes, with your own use of Claude Code. When the allowance is used up, requests fail until the vendor renews it. Then you ask again.
 - Everybody in the Slack channel you choose can start work. Begin with only yourself in it.
 - **Good to know: the AI works with the key of your coding AI.** Like every coding AI, the one in your factory holds the key it works with, just as it would on your own computer. Today that is your token of Claude Code. An AI can be misled by text it reads, so give the factory projects whose content you trust. If the key ever got out, someone could use your allowance with that vendor until you revoke it. They could not reach your code or your server with it, and it could cost you money only if you allowed the vendor to charge for use beyond your allowance. You revoke the key in your account with the vendor, and then you [give the installer a new one](#give-the-factory-a-new-key-of-the-coding-ai). We plan to keep the key away from the AI altogether.
 - Every pull request of your test project gets a security review: an AI reads the change and looks for security problems. No setting switches the review off, and the factory does not offer to merge a change (make it part of the project's main code) before the review has passed. Pull requests that are already open are reviewed too. That is why the test project should have none.

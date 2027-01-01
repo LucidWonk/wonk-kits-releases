@@ -38,7 +38,7 @@ The person who gave you this page wants your help with it. This part is for you.
 
 **How to work:**
 
-- First ask the person the questions under "Your choices", and give the recommendation with each. Wait for the answers. Do not choose an account for the person, even if only one is shown.
+- First ask the person the questions under "Your choices", one in each message, and give the recommendation with it. Wait for the answer before you ask the next. Do not choose an account for the person, even if only one is shown.
 - Repeat the choices in one short list and ask whether you may begin.
 - Do one numbered step at a time. What you can do yourself, in the browser or in a terminal, you do after the person agreed to it, and you say what you did. What you cannot do, or must not do, you give to the person: say exactly what to press or type, and wait until they say that it is done.
 - Before the last button, **Create GitHub App**, show the person the name, the account and the seven permissions, and ask whether you may press it.

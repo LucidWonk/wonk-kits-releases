@@ -58,7 +58,7 @@ The person who gave you this page wants your help with it. This part is for you.
 
 Where a step needs one of these, stop, tell the person exactly what to press or type, and wait until they say that it is done.
 
-**At the end,** tell the person what was removed, where the records are, which keys are cancelled, and what may still cost money.
+**At the end,** tell the person what was removed, where the records are, and which keys are cancelled. If the server was rented for the factory alone, say that it is still there until they delete it.
 
 ## What is removed and what stays
 
@@ -139,6 +139,6 @@ sudo rm -rf /root/wonk-kit-records-<day>-<time>
 
 **At GitHub.** Close the factory's open pull requests and delete its branches (the separate copies of the code in which it prepared changes). If you made a branch rule that requires the factory's security review, delete that rule too, because the factory no longer gives that result.
 
-**ONLY IF you rented the server for the factory alone:** delete the server at your hosting service, with its disks and copies. A server that is switched off can still cost money.
+**ONLY IF you rented the server for the factory alone:** delete the server at your hosting service, with its disks and copies. Switching it off is not enough, because the hosting service usually charges for a server until it is deleted.
 
 Thank you for trying Wonk Kits. If a problem made you stop, please [tell us about it](../../docs/REPORTING.md).
