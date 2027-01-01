@@ -24,7 +24,6 @@ Wonk Kits is a software factory: a program that takes your requests in a Slack c
 - **A GitHub account with a small test project.** GitHub is the website where your code is kept. The project needs a README, a file that describes it, and no open pull requests, which are proposed changes that wait for approval.
 - **A Slack workspace in which you may add an app.** Slack is the chat service in which you talk to the factory.
 - **A subscription of the coding AI,** which today is Claude Code, and Claude Code installed on your own computer.
-- **Some time in your browser.** We have not measured how long the set-up takes. Most of it is done in your browser before the installer starts. You can stop after any step and go on later.
 
 The standard installation uses only free plans and free software, on a server of your own. The set-up and every request use AI tokens under your AI licence. AI tokens are the units in which a vendor counts the work of its AI.
 
