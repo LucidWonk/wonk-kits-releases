@@ -38,10 +38,10 @@ The person who gave you this page wants your help with it. This part is for you.
 **How to work:**
 
 - First ask the person the questions under "Your choices", one in each message, and give the recommendation with it. Wait for the answer before you ask the next. Do not choose a workspace for the person, even if only one is shown.
-- Repeat the choices in one short list and ask whether you may begin.
-- Do one numbered step at a time. What you can do yourself, in the browser or in a terminal, you do after the person agreed to it, and you say what you did. What you cannot do, or must not do, you give to the person: say exactly what to press or type, and wait until they say that it is done.
-- Before you press **Create** for the app, show the person the name and the workspace, and ask whether you may press it. Ask once more before you create the channel.
-- After each step, check that what "You should see" describes is there. If a page or an answer looks different from these steps, say what you see and ask. Do not guess.
+- Then repeat the choices in one short message, together with what you are going to make: the app with its name and workspace, the block of text of step 1 that it is made from, and the channel with its name. Ask once whether you may begin.
+- **One yes for each step, not for each click.** Before a step, tell the person in a few lines what you are going to do in it from beginning to end: what will be made, with which names and where, and what you will leave to them. Ask once whether you may do it. After the yes, carry the whole step out without asking again. Then say what you did and what the person should see. Stop inside a step only for something on the list "What you must not do", or when what you find would change the result the person agreed to. A button or a page that only has another name than here is no reason to stop: take the one that plainly means the same, and say so afterwards. What you cannot do, or must not do, you give to the person: say exactly what to press or type, and wait until they say that it is done.
+- After the yes, create the app and the channel without asking again.
+- After each step, check that what "You should see" describes is there. If a page or an answer differs from these steps in a way that changes the result, say what you see and ask. Do not guess.
 
 **What you must not do:**
 
@@ -68,7 +68,7 @@ Slack can make an app from a manifest, a description of the whole app in one blo
 In your browser:
 
 1. Open `https://api.slack.com/apps` and sign in yourself. **You should see:** a page with the button **Create New App**.
-2. Choose **Create New App**, then **From a manifest**. **You should see:** a question about the workspace, or a box for the manifest. Slack asks which workspace the app is for, either before or after you paste the block. Choose your workspace when it asks.
+2. Choose **Create New App**, then **From a manifest**. Slack may call this choice **Paste a manifest** and show it under **From scratch**. **You should see:** a question about the workspace, or a box for the manifest. Slack asks which workspace the app is for, either before or after you paste the block. Choose your workspace when it asks.
 3. Choose **JSON** and delete what is in the box. Paste the block below. If you chose another name than `factory`, change it in both places in the block: after `"name"` and after `"display_name"`. Change nothing else. **You should see:** the block in the box, with the name you chose in both places.
 4. Choose **Next**. **You should see:** a summary of the app. Check that the workspace and the name are the ones you chose, then choose **Create**. If Slack asks you to accept terms, read them and decide yourself.
 

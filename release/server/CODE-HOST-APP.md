@@ -39,10 +39,10 @@ The person who gave you this page wants your help with it. This part is for you.
 **How to work:**
 
 - First ask the person the questions under "Your choices", one in each message, and give the recommendation with it. Wait for the answer before you ask the next. Do not choose an account for the person, even if only one is shown.
-- Repeat the choices in one short list and ask whether you may begin.
-- Do one numbered step at a time. What you can do yourself, in the browser or in a terminal, you do after the person agreed to it, and you say what you did. What you cannot do, or must not do, you give to the person: say exactly what to press or type, and wait until they say that it is done.
-- Before the last button, **Create GitHub App**, show the person the name, the account and the seven permissions, and ask whether you may press it.
-- If a page or an answer looks different from these steps, say what you see and ask. Do not guess.
+- Then repeat the choices in one short message, together with what you are going to make: the app with its name, the account and the seven permissions. Ask once whether you may begin.
+- **One yes for each step, not for each click.** Before a step, tell the person in a few lines what you are going to do in it from beginning to end: what will be made, with which names and where, and what you will leave to them. Ask once whether you may do it. After the yes, carry the whole step out without asking again. Then say what you did and what the person should see. Stop inside a step only for something on the list "What you must not do", or when what you find would change the result the person agreed to. A button or a page that only has another name than here is no reason to stop: take the one that plainly means the same, and say so afterwards. What you cannot do, or must not do, you give to the person: say exactly what to press or type, and wait until they say that it is done.
+- After the yes, fill in the form and press **Create GitHub App** without asking again.
+- If a page or an answer differs from these steps in a way that changes the result, say what you see and ask. Do not guess.
 
 **What you must not do:**
 

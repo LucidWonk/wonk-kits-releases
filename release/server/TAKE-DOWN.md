@@ -43,7 +43,7 @@ The person who gave you this page wants your help with it. This part is for you.
 - **Commands:** take one command at a time. Say what it does and on which machine it works: on the server, or on the person's own computer. Put the real values in place of the words in `< >`. If you can run commands, ask before each one, and run it only after a yes. A command for the server goes over `ssh` from the person's computer. If you cannot run commands, ask the person to type it in a terminal and to tell you what came out.
 - **Passwords:** never type a password and never ask for one. Where `ssh` or `sudo` asks for a password, give the person the exact command, and wait while they run it in their own terminal window. Do not change how the server signs people in to get round this.
 - **What may be pasted to you:** the removal command shows no key. Lines from the log or the records can hold private text of the person, so they need not paste those.
-- If a page or an answer looks different from these steps, say what you see and ask. Do not guess.
+- If a page or an answer differs from these steps in a way that changes the result, say what you see and ask. Do not guess.
 - **When a step fails:** say what you saw. Look for it in the step itself and follow what stands there. If it is not there, stop and say so. Do not make up a command to repair it. The page `REPORTING.md` in the folder `docs` says how to report a problem.
 
 **What you must not do:**

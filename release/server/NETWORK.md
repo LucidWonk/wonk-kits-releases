@@ -20,11 +20,11 @@ The person who gave you this page wants your help with it. This part is for you.
 **How to work:**
 
 - Do one block of commands at a time. Go on only when the person has confirmed what they see.
-- **Commands:** take one command at a time. Say what it does and on which machine it works: on the server, or on the person's own computer. Put the real values in place of the words in `< >`. If you can run commands, ask before each one, and run it only after a yes. A command for the server goes over `ssh` from the person's computer. If you cannot run commands, ask the person to type it in a terminal and to tell you what came out.
+- **Commands:** say on which machine each command works: on the server, or on the person's own computer. Put the real values in place of the words in `< >`. If you can run commands, show the commands of a step together, with what each one does, ask once for the step, and run them after the yes. Ask again only before a command that you did not show. A command for the server goes over `ssh` from the person's computer. If you cannot run commands, ask the person to type them in a terminal and to tell you what came out.
 - **Passwords:** never type a password and never ask for one. Where `ssh` or `sudo` asks for a password, give the person the exact command, and wait while they run it in their own terminal window. Do not change how the server signs people in to get round this.
 - Blocks that begin by giving a value or a command a name, such as `probe=` or `look()`, have to be typed in the same terminal as the blocks that use them.
 - **What may be pasted to you:** the commands of "Look whether it holds" show no key.
-- If a page or an answer looks different from these steps, say what you see and ask. Do not guess.
+- If a page or an answer differs from these steps in a way that changes the result, say what you see and ask. Do not guess.
 - **When a step fails:** say what you saw. Look for it in the section itself and follow what stands there. If it is not there, stop and say so. Do not make up a command to repair it. The page `REPORTING.md` in the folder `docs` says how to report a problem.
 
 **What you must not do:**
