@@ -47,10 +47,10 @@ sudo bash /opt/wonk-kit-<version>/release/server/take-down.sh
 The command first shows the name of the server, what will be removed and what will stay. Then it asks:
 
 ```text
-[?] Type the name of this server to take the factory down:
+[?] Type server-1 to take the factory down:
 ```
 
-Type the name exactly as the first line shows it. If you type anything else, the command ends with `That is not the name of this server.` and `Nothing was changed.`
+The question itself names the server (here `server-1`, as an example). Type that name exactly. If you type anything else, the command ends with `That is not the name of this server.` and `Nothing was changed.`
 
 **You should see,** as the last line, with the day and time in the name:
 

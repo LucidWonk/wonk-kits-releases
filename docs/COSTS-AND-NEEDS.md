@@ -24,7 +24,7 @@ The rest of this page explains each of these.
 
 **Required.** The factory's own program runs on this server. The coding AI, called the agent on this page, works there too, inside containers. A container is a closed-off box for one program. One piece of work by the agent, from your message to its answer, is called a run.
 
-- **System:** Ubuntu Server 26.04 LTS on an `x86_64` processor, which is a 64-bit Intel or AMD processor. The factory works on no other processor. A virtual server is fine.
+- **System:** Ubuntu Server 26.04 LTS or 26.10 on an `x86_64` processor, which is a 64-bit Intel or AMD processor. The factory works on no other processor. A virtual server is fine.
 - **Recommended size:** 8 processors, 16 GB of memory and 60 GB of disk.
 - **Less memory:** with less than 4 GB the installer (the program that sets up the factory) refuses. From 4 GB to less than 16 GB it continues and warns you: `NOT TRIED: several runs at once on a server with 8 GB of memory. They need 16 GB`. These figures are an estimate, not a measurement. One run may use up to 2 processors and 3 GB of memory unless you change that. With the first settings, one run works at a time. A review can work at the same time as that run.
 - **Disk:** nothing limits how much disk one run may use, so keep plenty free. With less than 20 GB free, the installer refuses.
